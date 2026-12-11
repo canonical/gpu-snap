@@ -32,6 +32,7 @@ usr/lib/i386-linux-gnu/dri/imx-drm_dri.so
 usr/lib/i386-linux-gnu/dri/imx-lcdif_dri.so
 usr/lib/i386-linux-gnu/dri/ingenic-drm_dri.so
 usr/lib/i386-linux-gnu/dri/iris_dri.so
+usr/lib/i386-linux-gnu/dri/kgsl_dri.so
 usr/lib/i386-linux-gnu/dri/kirin_dri.so
 usr/lib/i386-linux-gnu/dri/kms_swrast_dri.so
 usr/lib/i386-linux-gnu/dri/komeda_dri.so
@@ -41,6 +42,7 @@ usr/lib/i386-linux-gnu/dri/mcde_dri.so
 usr/lib/i386-linux-gnu/dri/mediatek_dri.so
 usr/lib/i386-linux-gnu/dri/meson_dri.so
 usr/lib/i386-linux-gnu/dri/mi0283qt_dri.so
+usr/lib/i386-linux-gnu/dri/msm_dri.so
 usr/lib/i386-linux-gnu/dri/mxsfb-drm_dri.so
 usr/lib/i386-linux-gnu/dri/nouveau_dri.so
 usr/lib/i386-linux-gnu/dri/nouveau_drv_video.so
@@ -324,8 +326,8 @@ usr/lib/i386-linux-gnu/libGLX.so.0*
 usr/lib/i386-linux-gnu/libGLX_indirect.so.0*
 usr/lib/i386-linux-gnu/libGLX_mesa.so.0*
 usr/lib/i386-linux-gnu/libGLdispatch.so.0*
-usr/lib/i386-linux-gnu/libLLVM-21.so
-usr/lib/i386-linux-gnu/libLLVM.so.21*
+usr/lib/i386-linux-gnu/libLLVM-22.so
+usr/lib/i386-linux-gnu/libLLVM.so.22*
 usr/lib/i386-linux-gnu/libVkLayer_INTEL_nullhw.so
 usr/lib/i386-linux-gnu/libVkLayer_MESA_anti_lag.so
 usr/lib/i386-linux-gnu/libVkLayer_MESA_device_select.so
@@ -354,7 +356,7 @@ usr/lib/i386-linux-gnu/libelf.so.1*
 usr/lib/i386-linux-gnu/libexpat.so.1*
 usr/lib/i386-linux-gnu/libexpatw.so.1*
 usr/lib/i386-linux-gnu/libffi.so.8*
-usr/lib/i386-linux-gnu/libgallium-26.0.3-1ubuntu1.so
+usr/lib/i386-linux-gnu/libgallium-26.2.4-1ubuntu1~26.04.1.so
 usr/lib/i386-linux-gnu/libgbm.so.1*
 usr/lib/i386-linux-gnu/libigdgmm.so.12*
 usr/lib/i386-linux-gnu/libmd.so.0*
@@ -372,6 +374,7 @@ usr/lib/i386-linux-gnu/libva.so.2*
 usr/lib/i386-linux-gnu/libvdpau.so.1*
 usr/lib/i386-linux-gnu/libvulkan.so.1*
 usr/lib/i386-linux-gnu/libvulkan_asahi.so
+usr/lib/i386-linux-gnu/libvulkan_freedreno.so
 usr/lib/i386-linux-gnu/libvulkan_intel.so
 usr/lib/i386-linux-gnu/libvulkan_intel_hasvk.so
 usr/lib/i386-linux-gnu/libvulkan_lvp.so
@@ -417,6 +420,7 @@ usr/lib/x86_64-linux-gnu/dri/imx-drm_dri.so
 usr/lib/x86_64-linux-gnu/dri/imx-lcdif_dri.so
 usr/lib/x86_64-linux-gnu/dri/ingenic-drm_dri.so
 usr/lib/x86_64-linux-gnu/dri/iris_dri.so
+usr/lib/x86_64-linux-gnu/dri/kgsl_dri.so
 usr/lib/x86_64-linux-gnu/dri/kirin_dri.so
 usr/lib/x86_64-linux-gnu/dri/kms_swrast_dri.so
 usr/lib/x86_64-linux-gnu/dri/komeda_dri.so
@@ -426,6 +430,7 @@ usr/lib/x86_64-linux-gnu/dri/mcde_dri.so
 usr/lib/x86_64-linux-gnu/dri/mediatek_dri.so
 usr/lib/x86_64-linux-gnu/dri/meson_dri.so
 usr/lib/x86_64-linux-gnu/dri/mi0283qt_dri.so
+usr/lib/x86_64-linux-gnu/dri/msm_dri.so
 usr/lib/x86_64-linux-gnu/dri/mxsfb-drm_dri.so
 usr/lib/x86_64-linux-gnu/dri/nouveau_dri.so
 usr/lib/x86_64-linux-gnu/dri/nouveau_drv_video.so
@@ -463,8 +468,8 @@ usr/lib/x86_64-linux-gnu/libGLX.so.0*
 usr/lib/x86_64-linux-gnu/libGLX_indirect.so.0*
 usr/lib/x86_64-linux-gnu/libGLX_mesa.so.0*
 usr/lib/x86_64-linux-gnu/libGLdispatch.so.0*
-usr/lib/x86_64-linux-gnu/libLLVM-21.so
-usr/lib/x86_64-linux-gnu/libLLVM.so.21*
+usr/lib/x86_64-linux-gnu/libLLVM-22.so
+usr/lib/x86_64-linux-gnu/libLLVM.so.22*
 usr/lib/x86_64-linux-gnu/libVkLayer_INTEL_nullhw.so
 usr/lib/x86_64-linux-gnu/libVkLayer_MESA_anti_lag.so
 usr/lib/x86_64-linux-gnu/libVkLayer_MESA_device_select.so
@@ -485,7 +490,7 @@ usr/lib/x86_64-linux-gnu/libdrm_amdgpu.so.1*
 usr/lib/x86_64-linux-gnu/libdrm_intel.so.1*
 usr/lib/x86_64-linux-gnu/libdrm_nouveau.so.2*
 usr/lib/x86_64-linux-gnu/libdrm_radeon.so.1*
-usr/lib/x86_64-linux-gnu/libgallium-26.0.3-1ubuntu1.so
+usr/lib/x86_64-linux-gnu/libgallium-26.2.4-1ubuntu1~26.04.1.so
 usr/lib/x86_64-linux-gnu/libgbm.so.1*
 usr/lib/x86_64-linux-gnu/libigdgmm.so.12*
 usr/lib/x86_64-linux-gnu/libnvidia-egl-gbm.so.1*
@@ -500,6 +505,7 @@ usr/lib/x86_64-linux-gnu/libva.so.2*
 usr/lib/x86_64-linux-gnu/libvdpau.so.1*
 usr/lib/x86_64-linux-gnu/libvulkan.so.1*
 usr/lib/x86_64-linux-gnu/libvulkan_asahi.so
+usr/lib/x86_64-linux-gnu/libvulkan_freedreno.so
 usr/lib/x86_64-linux-gnu/libvulkan_gfxstream.so
 usr/lib/x86_64-linux-gnu/libvulkan_intel.so
 usr/lib/x86_64-linux-gnu/libvulkan_intel_hasvk.so
@@ -522,6 +528,7 @@ usr/lib/x86_64-linux-gnu/libxcb-xfixes.so.0*
 usr/lib/x86_64-linux-gnu/libxcb.so.1*
 usr/lib/x86_64-linux-gnu/libxml2.so.16*
 usr/lib/x86_64-linux-gnu/libxshmfence.so.1*
+usr/lib/x86_64-linux-gnu/libz3.so.4*
 usr/lib/x86_64-linux-gnu/vdpau/libvdpau_trace.so.1*
 usr/lib/x86_64-linux-gnu/vdpau/libvdpau_va_gl.so
 usr/lib/x86_64-linux-gnu/vdpau/libvdpau_va_gl.so.1*
@@ -799,9 +806,9 @@ usr/share/doc/libglx0/changelog.Debian.gz
 usr/share/doc/libglx0/copyright
 usr/share/doc/libigdgmm12/changelog.Debian.gz
 usr/share/doc/libigdgmm12/copyright
-usr/share/doc/libllvm21/NEWS.Debian.gz
-usr/share/doc/libllvm21/changelog.Debian.gz
-usr/share/doc/libllvm21/copyright
+usr/share/doc/libllvm22/NEWS.Debian.gz
+usr/share/doc/libllvm22/changelog.Debian.gz
+usr/share/doc/libllvm22/copyright
 usr/share/doc/libmd0/changelog.Debian.gz
 usr/share/doc/libmd0/copyright
 usr/share/doc/libnvidia-egl-gbm1/changelog.Debian.gz
@@ -890,6 +897,8 @@ usr/share/doc/libxshmfence1/changelog.Debian.gz
 usr/share/doc/libxshmfence1/copyright
 usr/share/doc/libxxf86vm1/changelog.Debian.gz
 usr/share/doc/libxxf86vm1/copyright
+usr/share/doc/libz3-4/changelog.Debian.gz
+usr/share/doc/libz3-4/copyright
 usr/share/doc/libzstd1/changelog.Debian.gz
 usr/share/doc/libzstd1/copyright
 usr/share/doc/mesa-libgallium/changelog.Debian.gz
@@ -900,8 +909,26 @@ usr/share/doc/va-driver-all/changelog.Debian.gz
 usr/share/doc/va-driver-all/copyright
 usr/share/doc/zlib1g/changelog.Debian.gz
 usr/share/doc/zlib1g/copyright
+usr/share/drirc.d/00-anv-defaults.conf
+usr/share/drirc.d/00-asahi-defaults.conf
+usr/share/drirc.d/00-crocus-defaults.conf
+usr/share/drirc.d/00-d3d12-defaults.conf
+usr/share/drirc.d/00-hasvk-defaults.conf
+usr/share/drirc.d/00-hk-defaults.conf
+usr/share/drirc.d/00-iris-defaults.conf
+usr/share/drirc.d/00-lavapipe-defaults.conf
 usr/share/drirc.d/00-mesa-defaults.conf
+usr/share/drirc.d/00-msm-defaults.conf
+usr/share/drirc.d/00-nvk-defaults.conf
+usr/share/drirc.d/00-r300-defaults.conf
+usr/share/drirc.d/00-r600-defaults.conf
+usr/share/drirc.d/00-radeonsi-defaults.conf
 usr/share/drirc.d/00-radv-defaults.conf
+usr/share/drirc.d/00-turnip-defaults.conf
+usr/share/drirc.d/00-venus-defaults.conf
+usr/share/drirc.d/00-virtio_gpu-defaults.conf
+usr/share/drirc.d/00-vmwgfx-defaults.conf
+usr/share/drirc.d/00-zink-defaults.conf
 usr/share/egl/egl_external_platform.d/10_nvidia_wayland.json
 usr/share/egl/egl_external_platform.d/15_nvidia_gbm.json
 usr/share/egl/egl_external_platform.d/20_nvidia_xcb.json
@@ -921,7 +948,7 @@ usr/share/lintian/overrides/libgbm1
 usr/share/lintian/overrides/libgcc-s1
 usr/share/lintian/overrides/libgles2
 usr/share/lintian/overrides/libglvnd0
-usr/share/lintian/overrides/libllvm21
+usr/share/lintian/overrides/libllvm22
 usr/share/lintian/overrides/libpng16-16t64
 usr/share/lintian/overrides/libx11-6
 usr/share/lintian/overrides/libxml2-16
@@ -935,6 +962,7 @@ usr/share/vulkan/explicit_layer.d/VkLayer_INTEL_nullhw.json
 usr/share/vulkan/explicit_layer.d/VkLayer_MESA_overlay.json
 usr/share/vulkan/explicit_layer.d/VkLayer_MESA_screenshot.json
 usr/share/vulkan/icd.d/asahi_icd.json
+usr/share/vulkan/icd.d/freedreno_icd.json
 usr/share/vulkan/icd.d/gfxstream_vk_icd.json
 usr/share/vulkan/icd.d/intel_hasvk_icd.json
 usr/share/vulkan/icd.d/intel_icd.json

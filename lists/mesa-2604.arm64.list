@@ -110,7 +110,7 @@ usr/lib/aarch64-linux-gnu/libdrm_intel.so.1*
 usr/lib/aarch64-linux-gnu/libdrm_nouveau.so.2*
 usr/lib/aarch64-linux-gnu/libdrm_radeon.so.1*
 usr/lib/aarch64-linux-gnu/libdrm_tegra.so.0*
-usr/lib/aarch64-linux-gnu/libgallium-26.0.3-1ubuntu1.so
+usr/lib/aarch64-linux-gnu/libgallium-26.0.8-1ubuntu0.3.so
 usr/lib/aarch64-linux-gnu/libgbm.so.1*
 usr/lib/aarch64-linux-gnu/libnvidia-egl-gbm.so.1*
 usr/lib/aarch64-linux-gnu/libnvidia-egl-wayland.so.1*

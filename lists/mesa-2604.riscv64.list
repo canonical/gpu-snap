@@ -95,7 +95,7 @@ usr/lib/riscv64-linux-gnu/libdrm_amdgpu.so.1*
 usr/lib/riscv64-linux-gnu/libdrm_intel.so.1*
 usr/lib/riscv64-linux-gnu/libdrm_nouveau.so.2*
 usr/lib/riscv64-linux-gnu/libdrm_radeon.so.1*
-usr/lib/riscv64-linux-gnu/libgallium-26.0.3-1ubuntu1.so
+usr/lib/riscv64-linux-gnu/libgallium-26.0.8-1ubuntu0.3.so
 usr/lib/riscv64-linux-gnu/libgbm.so.1*
 usr/lib/riscv64-linux-gnu/libnvidia-egl-wayland.so.1*
 usr/lib/riscv64-linux-gnu/libnvidia-egl-xcb.so.1*
